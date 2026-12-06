@@ -4,9 +4,9 @@ Entry for the make.fun bounty "Bring the most people to the bounties you make on
 
 Bounty page: https://make.fun/bounty/bounty-entrants-daily-20261205-1600
 
-[![make.fun bounty](https://make.fun/badge/bounty-entrants-daily-20261205-1600.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600?r=zg3mv6w3)
-[![make.fun rank](https://make.fun/badge/bounty-entrants-daily-20261205-1600/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600?r=zg3mv6w3)
-[![make.fun reward](https://make.fun/badge/bounty-entrants-daily-20261205-1600/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600?r=zg3mv6w3)
+[![make.fun · bounty-entrants-daily-20261205-1600](https://make.fun/badge/bounty-entrants-daily-20261205-1600.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261205-1600)
+[![rank](https://make.fun/badge/bounty-entrants-daily-20261205-1600/Destro82d/bounty-entrants-daily-20261205-1600/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261205-1600)
+[![reward](https://make.fun/badge/bounty-entrants-daily-20261205-1600/Destro82d/bounty-entrants-daily-20261205-1600/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261205-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261205-1600)
 
 ## What it does
 
